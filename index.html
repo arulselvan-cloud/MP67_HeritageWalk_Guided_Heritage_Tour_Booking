@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta name="description" content="Explore guided heritage walks and cultural tours with heritage walk.">
+        <title>HeritageWalk| Guided Heritage tours</title>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <a href="#home" class="logo">
+                    HeritageWalk
+                </a>
+                <nav class="main-nav" aria-label="Main Navigation">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#tour-details">Tour Details</a></li>
+                        <li><a href="#book">Book</a></li>
+                        <li><a href="#my-booking">My Booking</a></li>
+                    </ul>
+                </nav>
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch theme">
+                    Dark Mode
+                </button>
+            </div>
+        </header>
+        <main>
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <p>DISCOVER INDIA'S HERITAGE</p>
+                    <h1>Every Street Has a Story</h1>
+                    <p>Explore historic temples, magnificent forts and cultural landmarks through guided heritage walks.</p>
+                    <div class="hero-actions">
+                        <a href="#tours">Explore Tours</a>
+                        <a href="#tour-details">How it Works</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img
+                        src="assets/images/hero-img.jpg"
+                        alt="Historic Meenakshi Amman Temple in Madurai">
+                </div>
+            </section>
+            <section id="tours" class="tours-section">
+                <div class="section-header">
+                    <h2>Explore Heritage Walks</h2>
+                    <p>Discover historic places, fascinating stories and cultural experiences through guided tours.</p>
+                </div>
+                <div class="tour-filters">
+                    <div class="filter-group">
+                        <label for="tour-search">Search tours</label>
+                        <input type="search" id="tour-search" placeholder="Search By title">
+                    </div>
+                    <div class="filter-group">
+                        <label for="city-filter">City</label>
+                        <select id="city-filter">
+                            <option value="">All Cities</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="theme-filter">Theme</label>
+                        <select id="theme-filter">
+                            <option value="">All Themes</option>
+                            <option value="Temples">Temples</option>
+                            <option value="Forts">Forts</option>
+                            <option value="Colonial">Colonial</option>
+                            <option value="Food">Food</option>
+                            <option value="Art">Art</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="language-filter">Language</label>
+                        <select id="language-filter">
+                            <option value="">All Languages</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="duration-filter">Duration</label>
+                        <select id="duration-filter">
+                            <option value="">All Durations</option>
+                            <option value="under-2">Under 2 hours</option>
+                            <option value="2-4">2-4 hours</option>
+                            <option value="full-day">Full Day</option>
+                        </select>
+                    </div>
+                    <button type="button" id="clear-filters">
+                        Clear Filters
+                    </button>
+                </div>
+                <div class="tour-results">
+                    <h3>Available Tours</h3>
+                    <p id="tour-loading" role="status" hidden>Loading tours..</p>
+                    <div id="tour-list" class="tour-grid"></div>
+                    <div id="tour-error" role="alert" hidden>
+                        <p>Could not load tours. Please try again.</p>
+                        <button type="button" id="retry-tours">Retry</button>
+                    </div>
+                    <div id="no-tours" hidden>
+                        <p>No tours found. Try changing your filters.</p>
+                        <button type="button" id="empty-clear-filters">
+                            Clear Filters
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
