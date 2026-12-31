@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <meta name="description" content="Explore guided heritage walks and cultural tours with heritage walk.">
-        <title>HeritageWalk| Guided Heritage tours</title>
+        <title>HeritageWalk | Guided Heritage tours</title>
     </head>
     <body>
         <header class="site-header">
@@ -109,6 +109,242 @@
                     </div>
                 </div>
             </section>
+            <section id="tour-details" class="tour-details-section">
+                     <div class="section-header">
+                        <h2>Tour Details</h2>
+                        <p>Discover the journey before you book.</p>
+                     </div>
+                     <div class="tour-overview" id="tour-overview">
+
+                     </div>
+                     <div class="tour-location">
+                        <div class="meeting-point">
+                            <h3>Meeting Point</h3>
+                            <p id="meeting-point"></p>
+                            <div class="meeting-map">
+
+                            </div>
+                        </div>
+                        <div class="tour-guidelines">
+                            <div class="things-to-carry">
+                             <h3>Things to Carry</h3>
+                             <ul id="things-to-carry"></ul>
+                            </div>
+                            <div class="dress-code">
+                                <h3>Dress Code</h3>
+                                <p id="dress-code"></p>
+                            </div>
+                        </div>
+                     </div>
+                     <div class="itinerary-section">
+                        <h3>Tour Itinerary</h3>
+                        <div class="itinerary-timeline" id="itinerary-timeline">
+
+                        </div>
+                     </div>
+                     <div class="departures-section">
+                        <h3>Available departures</h3>
+                        <div class="departure-filter">
+                            <label for="departure-language">Guide Language</label>
+                            <select id="departure-language">
+                                <option value="">All Languages</option>
+                            </select>
+                        </div>
+                        <div class="departure-table-wrapper">
+                            <table class="departure-table">
+                                <thead>
+                                    <tr>
+                                       <th scope="col">Date</th>
+                                       <th scope="col">Time</th>
+                                       <th scope="col">Language</th>
+                                       <th scope="col">Seats Left</th>
+                                       <th scope="col">Select</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="departure-list">
+
+                                </tbody>
+                            </table>
+                        </div>
+                        <p id="no-departures" hidden>
+                            No available Departures found.
+                        </p>
+                     </div>
+            </section>
+            <section id="book" class="booking-section">
+                <div class="section-header">
+                    <h2>Book your heritage walk</h2>
+                    <p>Select your visitor categories and plan your experience.</p>
+                </div>
+                <div class="visitor-selection">
+                    <h3>Select Visitor</h3>
+                    <div class="visitor-counter">
+                        <label for="adult-count">Adult</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Adult Visitors" id="adult-decrease">-</button>
+                            <output id="adult-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Adult Visitors" id="adult-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="visitor-counter">
+                        <label for="child-count">Child(5-12 years)</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Child Visitors" id="child-decrease">-</button>
+                            <output id="child-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Child Visitors" id="child-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="visitor-counter">
+                        <label for="student-count">Student</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Student Visitors" id="student-decrease">-</button>
+                            <output id="student-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Student Visitors" id="student-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="visitor-counter">
+                        <label for="senior-count">Senior(60+ years)</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Senior Visitors" id="senior-decrease">-</button>
+                            <output id="senior-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Senior Visitors" id="senior-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="visitor-counter">
+                        <label for="foreign-count">Foreign National</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Foreign Visitors" id="foreign-decrease">-</button>
+                            <output id="foreign-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Foreign Visitors" id="foreign-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="visitor-counter">
+                        <label for="infant-count">Under 5 Years</label>
+                        <div class="counter-controls">
+                            <button type="button" aria-label="Decrease Visitors" id="infant-decrease">-</button>
+                            <output id="infant-count" aria-live="polite">0</output>
+                            <button type="button" aria-label="Increase Visitors" id="infant-increase">+</button>
+                        </div>
+                    </div>
+                    <div class="conditional-field" id="student-id-field" hidden>
+                        <label for="student-id">Student ID</label>
+                        <input type="text" id="student-id" minlength="4" maxlength="20" required>
+                    </div>
+                    <div class="conditional-field" id="nationality-field" hidden>
+                        <label for="nationality">Nationality</label>
+                        <input type="text" id="nationality" name="nationality" required>
+                    </div>
+                </div>
+                <div class="pricing-section">
+                    <h2>Price Breakdown</h2>
+                    <div class="pricing-table-wrapper">
+                        <table class="pricing-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Category</th>
+                                    <th scope="col">Quantity</th>
+                                    <th scope="col">Rate</th>
+                                    <th scope="col">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody id="pricing-list">
+
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <th colspan="3"  scope="row">Group Discount</th>
+                                    <td id="group-discount">₹0</td>
+                                </tr>
+                                <tr>
+                                    <th colspan="3" scope="row">Total Amount</th>
+                                    <td id="total-amount">₹0</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+                <div class="lead-visitor-selection">
+                    <h3>Lead Visitor Details</h3>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="lead-name" >Full Name</label>
+                            <input type="text" id="lead-name" name="leadName" minlength="3" maxlength="50" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lead-mobile">Mobile Number</label>
+                            <input type="tel" id="lead-mobile" name="leadMobile" pattern="[+]?[0-9]{8,15}" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lead-email">Email Address</label>
+                            <input type="email" id="lead-email" name="leadEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lead-country">Country</label>
+                            <select id="lead-country" name="leadCountry" required>
+                                <option value="">Select your Country</option>
+                                <option value="India">India</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" id="book-submit">Confirm Booking</button>
+                    </form>
+                </div>
+            </section>
+            <section id="my-booking" class="my-booking-section">
+                <div class="section-header">
+                    <h2>My Booking</h2>
+                    <p>Retrieve your Booking and manage your heritage walk.</p>
+                </div>
+                <div class="booking-lookup">
+                    <h3>Find your Booking</h3>
+                    <form id="lookup-form">
+                        <div class="form-group">
+                            <label for="lookup-booking-id">Booking ID</label>
+                            <input type="text" id="lookup-booking-id" name="bookingID" placeholder="Example: HW-12345" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lookup-email">Email Address</label>
+                            <input type="email" id="lookup-email" name="lookupEmail" required>
+                        </div>
+                        <button type="submit" id="lookup-submit">Find Booking</button>
+                    </form>
+                </div>
+                <div id="booking-error" role="alert" hidden>
+                            <p>Booking not found. Please check your details.</p>
+                </div>
+                <div id="e-ticket" class="e-ticket" hidden>
+                            <h3>Your E-Ticket</h3>
+                            <div id="ticket-details"></div>
+                            <button type="button" id="cancel-booking">Cancel Booking</button>
+                </div>
+            </section>
         </main>
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>HeritageWalk</h2>
+                    <p>Discover India's heritage, one walk at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tours">Explore Tours</a></li>
+                        <li><a href="#tour-details">Tour Details</a></li>
+                        <li><a href="#book">Book a Tour</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="server-error-control">
+                <label for="simulate-error">
+                    <input type="checkbox" id="simulate-error">
+                    Simulate server error
+                </label>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HeritageWalk. All rights reserved.</p>
+                <a href="#home">Back to Top</a>
+            </div>
+        </footer>
     </body>
 </html>
