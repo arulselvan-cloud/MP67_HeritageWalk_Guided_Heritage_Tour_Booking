@@ -4,11 +4,23 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <meta name="description" content="Explore guided heritage walks and cultural tours with heritage walk.">
+        <link rel="icon" href="data:,">
         <title>HeritageWalk | Guided Heritage tours</title>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+       <!-- CSS Files -->
+       <link rel="stylesheet" href="css/variables.css">
+       <link rel="stylesheet" href="css/base.css">
+       <link rel="stylesheet" href="css/layout.css">
+       <link rel="stylesheet" href="css/components.css">
+       <link rel="stylesheet" href="css/responsive.css">
     </head>
     <body>
         <header class="site-header">
-            <div class="container">
+            <div class="container header-container">
                 <a href="#home" class="logo">
                     HeritageWalk
                 </a>
@@ -32,22 +44,29 @@
         </header>
         <main>
             <section id="home" class="hero">
-                <div class="hero-content">
-                    <p>DISCOVER INDIA'S HERITAGE</p>
-                    <h1>Every Street Has a Story</h1>
-                    <p>Explore historic temples, magnificent forts and cultural landmarks through guided heritage walks.</p>
-                    <div class="hero-actions">
-                        <a href="#tours">Explore Tours</a>
-                        <a href="#tour-details">How it Works</a>
-                    </div>
+                <div class="container hero-container">
+
+                    <div class="hero-content">
+                       <p>DISCOVER INDIA'S HERITAGE</p>
+                       <h1>Every Street Has a Story</h1>
+                       <p>Explore historic temples, magnificent forts and cultural landmarks through guided heritage walks.</p>
+
+                       <div class="hero-actions">
+                       <a href="#tours">Explore Tours</a>
+                       <a href="#tour-details">How it Works</a>
+                     </div>
                 </div>
-                <div class="hero-image">
-                    <img
-                        src="assets/images/hero-img.jpg"
-                        alt="Historic Meenakshi Amman Temple in Madurai">
-                </div>
-            </section>
+
+        <div class="hero-image">
+            <img
+                src="assets/images/hero-img.jpg"
+                alt="Historic Meenakshi Amman Temple in Madurai">
+        </div>
+
+    </div>
+</section>
             <section id="tours" class="tours-section">
+                <div class="container">
                 <div class="section-header">
                     <h2>Explore Heritage Walks</h2>
                     <p>Discover historic places, fascinating stories and cultural experiences through guided tours.</p>
@@ -95,7 +114,7 @@
                 </div>
                 <div class="tour-results">
                     <h3>Available Tours</h3>
-                    <p id="tour-loading" role="status" hidden>Loading tours..</p>
+                    <p id="tour-loading" role="status" hidden>Loading tours...</p>
                     <div id="tour-list" class="tour-grid"></div>
                     <div id="tour-error" role="alert" hidden>
                         <p>Could not load tours. Please try again.</p>
@@ -107,9 +126,11 @@
                             Clear Filters
                         </button>
                     </div>
-                </div>
+                  </div>
+            </div>
             </section>
             <section id="tour-details" class="tour-details-section">
+                <div class="container tour-details-container">
                      <div class="section-header">
                         <h2>Tour Details</h2>
                         <p>Discover the journey before you book.</p>
@@ -121,9 +142,13 @@
                         <div class="meeting-point">
                             <h3>Meeting Point</h3>
                             <p id="meeting-point"></p>
-                            <div class="meeting-map">
-
-                            </div>
+                            <iframe
+                                class="meeting-map"
+                                id="meeting-map-frame"
+                                title="Map showing the tour meeting point"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
                         </div>
                         <div class="tour-guidelines">
                             <div class="things-to-carry">
@@ -150,6 +175,7 @@
                                 <option value="">All Languages</option>
                             </select>
                         </div>
+
                         <div class="departure-table-wrapper">
                             <table class="departure-table">
                                 <thead>
@@ -167,11 +193,13 @@
                             </table>
                         </div>
                         <p id="no-departures" hidden>
-                            No available Departures found.
+                            No available departures found.
                         </p>
                      </div>
+                </div>
             </section>
             <section id="book" class="booking-section">
+                <div class="container">
                 <div class="section-header">
                     <h2>Book your heritage walk</h2>
                     <p>Select your visitor categories and plan your experience.</p>
@@ -221,18 +249,18 @@
                     <div class="visitor-counter">
                         <label for="infant-count">Under 5 Years</label>
                         <div class="counter-controls">
-                            <button type="button" aria-label="Decrease Visitors" id="infant-decrease">-</button>
+                            <button type="button" aria-label="Decrease Under 5 Visitors" id="infant-decrease">-</button>
                             <output id="infant-count" aria-live="polite">0</output>
-                            <button type="button" aria-label="Increase Visitors" id="infant-increase">+</button>
+                            <button type="button" aria-label="Increase Under 5 Visitors" id="infant-increase">+</button>
                         </div>
                     </div>
                     <div class="conditional-field" id="student-id-field" hidden>
                         <label for="student-id">Student ID</label>
-                        <input type="text" id="student-id" minlength="4" maxlength="20" required>
+                        <input type="text" id="student-id" name="studentId" minlength="4" maxlength="20">
                     </div>
                     <div class="conditional-field" id="nationality-field" hidden>
                         <label for="nationality">Nationality</label>
-                        <input type="text" id="nationality" name="nationality" required>
+                        <input type="text" id="nationality" name="nationality">
                     </div>
                 </div>
                 <div class="pricing-section">
@@ -289,8 +317,10 @@
                         <button type="submit" id="book-submit">Confirm Booking</button>
                     </form>
                 </div>
+                </div>
             </section>
             <section id="my-booking" class="my-booking-section">
+                <div class="container">
                 <div class="section-header">
                     <h2>My Booking</h2>
                     <p>Retrieve your Booking and manage your heritage walk.</p>
@@ -317,9 +347,11 @@
                             <div id="ticket-details"></div>
                             <button type="button" id="cancel-booking">Cancel Booking</button>
                 </div>
+                </div>
             </section>
         </main>
         <footer class="site-footer">
+            <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
                     <h2>HeritageWalk</h2>
@@ -344,6 +376,7 @@
             <div class="footer-bottom">
                 <p>&copy; 2026 HeritageWalk. All rights reserved.</p>
                 <a href="#home">Back to Top</a>
+            </div>
             </div>
         </footer>
     </body>

@@ -1,0 +1,54 @@
+:root{
+    /*brand colors*/
+    --color-primary:darkolivegreen;
+    --color-secondary:peru;
+    --color-accent:burlywood;
+    /* light theme */
+    --color-background:floralwhite;
+    --color-surface:white;
+    --color-text:darkslategray;
+    --color-muted:dimgray;
+    /*status Colors*/
+    --color-success:green;
+    --color-warning:goldenrod;
+    --color-error:firebrick;
+    /*typography*/
+    --font-heading:"Playfair Display",serif;
+    --font-body:"Inter",sans-serif;
+    /*spacing*/
+    --spacing-1:0.25rem;
+    --spacing-2:0.5rem;
+    --spacing-3:1rem;
+    --spacing-4:1.5rem;
+    --spacing-5:2rem;
+    --spacing-6:3rem;
+    /*Borders*/
+    --border-radius-sm:0.25rem;
+    --border-radius-md:0.5rem;
+    --border-radius-lg:1rem;
+    --border-color:gainsboro;
+    /*Effects*/
+    --shadow-sm:0 2px 6px rgba(0,0,0,0.06);
+    --shadow-md:0 4px 12px rgba(0,0,0,0.10);
+    /*layout*/
+    --container-width:1200px;
+}
+/*Dark theme*/
+[data-theme="dark"]{
+    --color-background:black;
+    --color-surface:darkslategray;
+    --color-text:ivory;
+    --color-muted:silver;
+    --border-color:dimgray;
+
+    --color-primary:darkseagreen;
+    --color-secondary:tan;
+    --color-accent:wheat;
+
+    --color-success:lightgreen;
+    --color-warning:khaki;
+    --color-error:lightcoral;
+
+    --shadow-sm:0 2px 6px rgba(0,0,0,0.2);
+    --shadow-md:0 4px 12px rgba(0,0,0,0.3);
+}

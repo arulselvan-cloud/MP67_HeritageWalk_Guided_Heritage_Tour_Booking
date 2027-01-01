@@ -1,0 +1,154 @@
+/*Main Container*/
+.container{
+    width:90%;
+    max-width:var(--container-width);
+    margin:0 auto;
+}
+/*Section Padding*/
+section{
+    padding:var(--spacing-6) 0;
+}
+/*header layout*/
+.site-header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background-color:var(--color-surface);
+    border-bottom:1px solid var(--border-color);
+}
+.header-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:var(--spacing-3);
+    min-height:4.5rem;
+}
+/*navigation layout*/
+.main-nav{
+    display:flex;
+    align-items:center;
+    gap:var(--spacing-4);
+}
+.main-nav ul{
+    display:flex;
+    align-items:center;
+    gap:var(--spacing-4);
+    list-style:none;
+}
+/*Hero Section Layout*/
+.hero-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:var(--spacing-5);
+}
+.hero-content{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:var(--spacing-3);
+}
+.hero-image{
+    width:100%;
+    height:400px;
+    overflow:hidden;
+    border-radius:var(--border-radius-lg);
+}
+.hero-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+/*Tours Grid Layout*/
+.tour-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:var(--spacing-4);
+}
+/*Tour Details layout*/
+.tour-details-container{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-4);
+}
+/*Tour Location Layout*/
+.tour-location{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:var(--spacing-4);
+}
+/*Tour GuideLines Layout*/
+.tour-guidelines{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-3);
+}
+/*Itinerary Layout*/
+.itinerary-timeline{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-4);
+}
+/*Booking Section layout*/
+.visitor-selection{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:var(--spacing-3);
+}
+.visitor-selection h3{
+    grid-column:1/-1;
+}
+.visitor-counter{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:var(--spacing-3);
+}
+.counter-controls{
+    display:flex;
+    align-items:center;
+    gap:var(--spacing-2);
+}
+.pricing-section,
+.lead-visitor-selection{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-3);
+}
+.form-group{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-2);
+}
+/*My Booking Layout*/
+.booking-section .container,
+.my-booking-section .container{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-4);
+}
+.booking-lookup,
+.e-ticket{
+    display:flex;
+    flex-direction:column;
+    gap:var(--spacing-3);
+}
+/*Footer Layout*/
+.site-footer{
+    padding:var(--spacing-5) 5%;
+}
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    gap:var(--spacing-5);
+}
+.footer-links ul{
+    list-style:none;
+}
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:var(--spacing-3);
+    margin-top:var(--spacing-4);
+}
