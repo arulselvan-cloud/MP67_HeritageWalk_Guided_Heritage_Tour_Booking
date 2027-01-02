@@ -71,6 +71,13 @@ section{
     flex-direction:column;
     gap:var(--spacing-4);
 }
+/*Tour Filter Layout*/
+.tour-filters{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:var(--spacing-3);
+    align-items:end;
+}
 /*Tour Location Layout*/
 .tour-location{
     display:grid;
@@ -151,4 +158,11 @@ section{
     align-items:center;
     gap:var(--spacing-3);
     margin-top:var(--spacing-4);
+}
+/*Hero Action Buttons*/
+.hero-actions{
+    display:flex;
+    align-items:center;
+    gap:var(--spacing-3);
+    flex-wrap:wrap;
 }
